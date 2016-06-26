@@ -18,4 +18,5 @@ The goal is to create a system like SONOS or similar using free software.
 * http://crysol.org/es/node/1063
 
 ### Volumio
+* https://volumio.org/
 * https://github.com/volumio/Volumio2/wiki/WebSockets-API-Reference
