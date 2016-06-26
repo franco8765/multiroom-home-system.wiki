@@ -9,6 +9,10 @@ Volumio implementa la función Spotify Connect que requiere premium para control
 
 La idea es conseguir que cualquier dispositivo con bluetooth pueda conectarse al sistema y reproducir en cualquier habitación de forma sincronizada siendo el propio smartphone la fuente de audio.
 
+Otro de los problemas es la conectividad bluetooth. Actualmente existen multitud de sistemas multiroom pero solo permiten una conexión por bluetooth.
+Esto se va a intentar resolver creando un sistema distribuido de receptores bluetooth utilizando Raspberry pi que se colocarán en cada habitación y servirán tanto de receptor bluetooth como reproductor con Volumio.
+
+Cuando un dispositivo se conecte a una Raspberry pi por bluetooth, esta creará un streming que será enviado a un controlador y este a su vez lo volverá a transmitir a los reproductores en cada habitación.
 
 
 ## Links
