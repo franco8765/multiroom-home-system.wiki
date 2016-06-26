@@ -2,6 +2,12 @@
 
 The goal is to create a system like SONOS or similar using free software.
 
+Unos de los problemas que se quiere resolver es utilizar los dispositivos móviles como fuente de cualquier streaming.
+Actualmente Volumio es muy bueno usando un repositorio local de audio bien sea en un NAS u otro.
+El problema viene cuando se quiere usar un sistema de streaming  como spotify desde un smartphone.
+Volumio implementa la función Spotify Connect que requiere premium para controlarlo. También  implementa AirPlay para iOS y funciona muy bien pero solo es útil para dispositivos Apple.
+
+La idea es conseguir que cualquier dispositivo con bluetooth pueda conectarse al sistema y reproducir en cualquier habitación de forma sincronizada siendo el propio smartphone la fuente de audio.
 
 
 
