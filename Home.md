@@ -9,10 +9,10 @@ From Android, you can not streaming directly to Volumio or other lan output devi
 Volumio implements Spotify Connect but requires premium.
 It also implements AirPlay for iOS and works very well but is useful only for Apple devices.
 
-The idea is to get any device with Bluetooth can connect to the system and play in any room.
-
 Another problem is the Bluetooth connectivity. Currently there are many multiroom systems but only allow one connection via Bluetooth. By definition, bluetooth can not connect more than one device.
 This is going to try to solve by creating a distributed system using bluetooth receivers Raspberry pi to be placed in each room and will serve both, player with Volumio and bluetooth receiver.
+
+The idea is to get any device with Bluetooth can connect to the system and play in any room.
 
 When a device is connected to a Raspberry Pi by bluetooth, this will create a streaming that will be sent to a controller and this will transmit it to the players in each room.
 
