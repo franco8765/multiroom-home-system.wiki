@@ -14,6 +14,7 @@ Esto se va a intentar resolver creando un sistema distribuido de receptores blue
 
 Cuando un dispositivo se conecte a una Raspberry pi por bluetooth, esta creará un streming que será enviado a un controlador y este a su vez lo volverá a transmitir a los reproductores en cada habitación.
 
+![](multiroom-home-system/Stream flow components.001.jpeg)
 
 ## Links
 ### Streaming
