@@ -2,17 +2,19 @@
 
 The goal is to create a system like SONOS or similar using free software.
 
-Unos de los problemas que se quiere resolver es utilizar los dispositivos móviles como fuente de cualquier streaming.
-Actualmente Volumio es muy bueno usando un repositorio local de audio bien sea en un NAS u otro.
-El problema viene cuando se quiere usar un sistema de streaming  como spotify desde un smartphone.
-Volumio implementa la función Spotify Connect que requiere premium para controlarlo. También  implementa AirPlay para iOS y funciona muy bien pero solo es útil para dispositivos Apple.
+One of the problems to be solved is to use mobile devices as source and control of the stream.
+Currently Volumio is very good using a local repository of audio either in a NAS or another.
+The problem comes when you want to use a system like spotify from a smartphone.
+From Android, you can not streaming directly to Volumio or other lan output device. You need a bluetooth receiver.
+Volumio implements Spotify Connect but requires premium.
+It also implements AirPlay for iOS and works very well but is useful only for Apple devices.
 
-La idea es conseguir que cualquier dispositivo con bluetooth pueda conectarse al sistema y reproducir en cualquier habitación de forma sincronizada siendo el propio smartphone la fuente de audio.
+The idea is to get any device with Bluetooth can connect to the system and play in any room.
 
-Otro de los problemas es la conectividad bluetooth. Actualmente existen multitud de sistemas multiroom pero solo permiten una conexión por bluetooth.
-Esto se va a intentar resolver creando un sistema distribuido de receptores bluetooth utilizando Raspberry pi que se colocarán en cada habitación y servirán tanto de receptor bluetooth como reproductor con Volumio.
+Another problem is the Bluetooth connectivity. Currently there are many multiroom systems but only allow one connection via Bluetooth. By definition, bluetooth can not connect more than one device.
+This is going to try to solve by creating a distributed system using bluetooth receivers Raspberry pi to be placed in each room and will serve both, player with Volumio and bluetooth receiver.
 
-Cuando un dispositivo se conecte a una Raspberry pi por bluetooth, esta creará un streming que será enviado a un controlador y este a su vez lo volverá a transmitir a los reproductores en cada habitación.
+When a device is connected to a Raspberry Pi by bluetooth, this will create a streaming that will be sent to a controller and this will transmit it to the players in each room.
 
 ![](https://github.com/franco8765/multiroom-home-system/blob/master/Stream%20flow%20components.001.jpeg)
 
